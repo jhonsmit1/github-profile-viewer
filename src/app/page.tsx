@@ -30,9 +30,7 @@ export default function HomePage() {
           <h1 className="text-4xl font-bold text-white mb-2">
             GitHub Profile Viewer
           </h1>
-          <p className="text-github-muted text-lg">
-            Explore GitHub profiles
-          </p>
+          <p className="text-github-muted text-lg">Explore GitHub profiles</p>
         </header>
 
         {/* Search */}
@@ -43,7 +41,6 @@ export default function HomePage() {
         {status === 'error' && error && <ErrorMessage message={error} />}
         {status === 'success' && user && <ProfileCard user={user} />}
       </div>
-
     </main>
   );
 }
